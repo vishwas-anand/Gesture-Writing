@@ -58,4 +58,4 @@ Gesture-Writing
 - Save drawing as image  
 - Eraser mode  
 
-## 👨‍💻 Author
+
